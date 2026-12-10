@@ -1,0 +1,14 @@
+{
+  "name": "amanda-amachree-product-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Accessible, responsive static portfolio for Amanda Amachree.",
+  "scripts": {
+    "check": "node scripts/validate.mjs",
+    "test": "node --test",
+    "build": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
